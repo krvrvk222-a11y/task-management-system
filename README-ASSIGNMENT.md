@@ -1,0 +1,36 @@
+# Assignment coverage checklist
+
+- [x] User signup & login
+- [x] JWT-based authentication
+- [x] Basic email/password validation
+- [x] Create task
+- [x] View tasks
+- [x] Update task
+- [x] Delete task
+- [x] Mark task completed
+- [x] Title
+- [x] Description
+- [x] Status: Todo / In Progress / Done
+- [x] Priority: Low / Medium / High
+- [x] Due date
+- [x] Filter by status
+- [x] Filter by priority
+- [x] Search by title
+- [x] Total number of tasks
+- [x] Completed tasks
+- [x] Pending tasks
+- [x] Completion percentage
+- [x] Stats cards
+- [x] Basic charts
+- [x] Clean UI
+- [x] Task list
+- [x] Create/update form
+- [x] Analytics dashboard
+- [x] Loading/error states
+- [x] Pagination
+- [x] Sorting by due date / priority
+- [x] Responsive design
+- [x] Dark mode
+- [x] Global error middleware
+- [x] MongoDB indexes
+- [x] README setup/API/design decisions
